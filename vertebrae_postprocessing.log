@@ -1,0 +1,94 @@
+2026-06-14 21:38:39,179  Found 2 case(s) to process.
+2026-06-14 21:38:51,903  BDMAP_00000006: vertebrae_C1, removed 642 leakage/noise voxels.
+2026-06-14 21:39:07,444  BDMAP_00000006: vertebrae_C2, removed 118 leakage/noise voxels.
+2026-06-14 21:39:23,198  BDMAP_00000006: vertebrae_C3, removed 32 leakage/noise voxels.
+2026-06-14 21:40:17,873  BDMAP_00000006: vertebrae_C6, removed 8 leakage/noise voxels.
+2026-06-14 21:42:09,971  BDMAP_00000006: vertebrae_T5, removed 8 leakage/noise voxels.
+2026-06-14 21:42:25,409  BDMAP_00000006: vertebrae_T6, removed 4 leakage/noise voxels.
+2026-06-14 21:43:58,937  BDMAP_00000006: vertebrae_T11, removed 36 leakage/noise voxels.
+2026-06-14 21:44:33,811  BDMAP_00000006: vertebrae_L1, removed 44 leakage/noise voxels.
+2026-06-14 21:45:28,058  BDMAP_00000006: vertebrae_L4, removed 16 leakage/noise voxels.
+2026-06-14 21:45:43,884  BDMAP_00000006: vertebrae_L5, removed 26 leakage/noise voxels.
+2026-06-14 21:45:47,426  BDMAP_00000006: done, 24 vertebrae retained.
+2026-06-14 21:46:32,561  BDMAP_00000031: vertebrae_C1, removed 62 leakage/noise voxels.
+2026-06-14 21:49:45,497  BDMAP_00000031: vertebrae_C4, removed 125 leakage/noise voxels.
+2026-06-14 21:50:39,535  BDMAP_00000031: vertebrae_C5, removed 12 leakage/noise voxels.
+2026-06-14 21:51:32,917  BDMAP_00000031: vertebrae_C6, removed 160 leakage/noise voxels.
+2026-06-14 21:52:26,377  BDMAP_00000031: vertebrae_C7, removed 511 leakage/noise voxels.
+2026-06-14 21:53:19,398  BDMAP_00000031: vertebrae_T1, removed 8 leakage/noise voxels.
+2026-06-14 21:54:13,243  BDMAP_00000031: vertebrae_T2, removed 533 leakage/noise voxels.
+2026-06-14 21:55:07,938  BDMAP_00000031: vertebrae_T3, removed 1280 leakage/noise voxels.
+2026-06-14 21:56:02,262  BDMAP_00000031: vertebrae_T4, removed 2195 leakage/noise voxels.
+2026-06-14 21:56:55,932  BDMAP_00000031: vertebrae_T5, removed 6840 leakage/noise voxels.
+2026-06-14 21:57:50,079  BDMAP_00000031: vertebrae_T6, removed 5806 leakage/noise voxels.
+2026-06-14 21:58:43,576  BDMAP_00000031: vertebrae_T7, removed 414 leakage/noise voxels.
+2026-06-14 21:59:37,309  BDMAP_00000031: vertebrae_T8, removed 144 leakage/noise voxels.
+2026-06-14 22:00:30,790  BDMAP_00000031: vertebrae_T9, removed 20397 leakage/noise voxels.
+2026-06-14 22:00:50,659  Found 2 case(s) to process.
+2026-06-14 22:01:03,616  BDMAP_00000006: vertebrae_C1, removed 642 leakage/noise voxels.
+2026-06-14 22:01:19,410  BDMAP_00000006: vertebrae_C2, removed 118 leakage/noise voxels.
+2026-06-14 22:01:35,048  BDMAP_00000006: vertebrae_C3, removed 32 leakage/noise voxels.
+2026-06-14 22:02:29,131  BDMAP_00000006: vertebrae_C6, removed 8 leakage/noise voxels.
+2026-06-14 22:04:20,871  BDMAP_00000006: vertebrae_T5, removed 8 leakage/noise voxels.
+2026-06-14 22:04:36,374  BDMAP_00000006: vertebrae_T6, removed 4 leakage/noise voxels.
+2026-06-14 22:06:10,824  BDMAP_00000006: vertebrae_T11, removed 36 leakage/noise voxels.
+2026-06-14 22:06:46,559  BDMAP_00000006: vertebrae_L1, removed 44 leakage/noise voxels.
+2026-06-14 22:07:41,446  BDMAP_00000006: vertebrae_L4, removed 16 leakage/noise voxels.
+2026-06-14 22:07:57,295  BDMAP_00000006: vertebrae_L5, removed 26 leakage/noise voxels.
+2026-06-14 22:08:00,880  BDMAP_00000006: done, 24 vertebrae retained.
+2026-06-14 22:08:47,138  BDMAP_00000031: vertebrae_C1, removed 62 leakage/noise voxels.
+2026-06-14 22:11:59,470  BDMAP_00000031: vertebrae_C4, removed 125 leakage/noise voxels.
+2026-06-14 22:12:53,010  BDMAP_00000031: vertebrae_C5, removed 12 leakage/noise voxels.
+2026-06-14 22:13:45,852  BDMAP_00000031: vertebrae_C6, removed 160 leakage/noise voxels.
+2026-06-14 22:14:39,575  BDMAP_00000031: vertebrae_C7, removed 511 leakage/noise voxels.
+2026-06-14 22:15:32,844  BDMAP_00000031: vertebrae_T1, removed 8 leakage/noise voxels.
+2026-06-14 22:16:26,388  BDMAP_00000031: vertebrae_T2, removed 533 leakage/noise voxels.
+2026-06-14 22:17:20,104  BDMAP_00000031: vertebrae_T3, removed 1280 leakage/noise voxels.
+2026-06-14 22:18:13,607  BDMAP_00000031: vertebrae_T4, removed 2195 leakage/noise voxels.
+2026-06-14 22:19:07,208  BDMAP_00000031: vertebrae_T5, removed 6840 leakage/noise voxels.
+2026-06-14 22:20:00,939  BDMAP_00000031: vertebrae_T6, removed 5806 leakage/noise voxels.
+2026-06-14 22:20:54,912  BDMAP_00000031: vertebrae_T7, removed 414 leakage/noise voxels.
+2026-06-14 22:21:48,778  BDMAP_00000031: vertebrae_T8, removed 144 leakage/noise voxels.
+2026-06-14 22:22:42,675  BDMAP_00000031: vertebrae_T9, removed 20397 leakage/noise voxels.
+2026-06-14 22:23:36,490  BDMAP_00000031: vertebrae_T10, removed 380 leakage/noise voxels.
+2026-06-14 22:24:30,477  BDMAP_00000031: vertebrae_T11, removed 33175 leakage/noise voxels.
+2026-06-14 22:25:24,650  BDMAP_00000031: vertebrae_T12, removed 14147 leakage/noise voxels.
+2026-06-14 22:26:17,875  BDMAP_00000031: vertebrae_L1, removed 19737 leakage/noise voxels.
+2026-06-14 22:27:11,481  BDMAP_00000031: vertebrae_L2, removed 452 leakage/noise voxels.
+2026-06-14 22:28:05,427  BDMAP_00000031: vertebrae_L3, removed 34 leakage/noise voxels.
+2026-06-14 22:28:58,867  BDMAP_00000031: vertebrae_L4, removed 6 leakage/noise voxels.
+2026-06-14 22:30:20,480  BDMAP_00000031: done, 24 vertebrae retained.
+2026-06-14 22:38:23,768  Found 2 case(s) to process.
+2026-06-14 22:38:37,054  BDMAP_00000006: vertebrae_C1, removed 642 leakage/noise voxels.
+2026-06-14 22:38:53,100  BDMAP_00000006: vertebrae_C2, removed 118 leakage/noise voxels.
+2026-06-14 22:39:08,580  BDMAP_00000006: vertebrae_C3, removed 32 leakage/noise voxels.
+2026-06-14 22:40:04,364  BDMAP_00000006: vertebrae_C6, removed 8 leakage/noise voxels.
+2026-06-14 22:41:58,994  BDMAP_00000006: vertebrae_T5, removed 8 leakage/noise voxels.
+2026-06-14 22:42:15,016  BDMAP_00000006: vertebrae_T6, removed 4 leakage/noise voxels.
+2026-06-14 22:43:48,751  BDMAP_00000006: vertebrae_T11, removed 36 leakage/noise voxels.
+2026-06-14 22:44:24,402  BDMAP_00000006: vertebrae_L1, removed 44 leakage/noise voxels.
+2026-06-14 22:45:19,220  BDMAP_00000006: vertebrae_L4, removed 16 leakage/noise voxels.
+2026-06-14 22:45:35,156  BDMAP_00000006: vertebrae_L5, removed 26 leakage/noise voxels.
+2026-06-14 22:45:38,703  BDMAP_00000006: done, 24 vertebrae retained.
+2026-06-14 22:46:24,194  BDMAP_00000031: vertebrae_C1, removed 62 leakage/noise voxels.
+2026-06-14 22:49:37,152  BDMAP_00000031: vertebrae_C4, removed 125 leakage/noise voxels.
+2026-06-14 22:50:31,911  BDMAP_00000031: vertebrae_C5, removed 12 leakage/noise voxels.
+2026-06-14 22:51:26,113  BDMAP_00000031: vertebrae_C6, removed 160 leakage/noise voxels.
+2026-06-14 22:52:20,366  BDMAP_00000031: vertebrae_C7, removed 511 leakage/noise voxels.
+2026-06-14 22:53:15,441  BDMAP_00000031: vertebrae_T1, removed 8 leakage/noise voxels.
+2026-06-14 22:54:10,185  BDMAP_00000031: vertebrae_T2, removed 533 leakage/noise voxels.
+2026-06-14 22:55:04,317  BDMAP_00000031: vertebrae_T3, removed 1280 leakage/noise voxels.
+2026-06-14 22:55:58,591  BDMAP_00000031: vertebrae_T4, removed 2195 leakage/noise voxels.
+2026-06-14 22:56:53,208  BDMAP_00000031: vertebrae_T5, removed 6840 leakage/noise voxels.
+2026-06-14 22:57:47,956  BDMAP_00000031: vertebrae_T6, removed 5806 leakage/noise voxels.
+2026-06-14 22:58:42,229  BDMAP_00000031: vertebrae_T7, removed 414 leakage/noise voxels.
+2026-06-14 22:59:36,087  BDMAP_00000031: vertebrae_T8, removed 144 leakage/noise voxels.
+2026-06-14 23:00:30,449  BDMAP_00000031: vertebrae_T9, removed 3579 leakage/noise voxels.
+2026-06-14 23:01:24,325  BDMAP_00000031: vertebrae_T10, removed 380 leakage/noise voxels.
+2026-06-14 23:02:18,808  BDMAP_00000031: vertebrae_T11, removed 1504 leakage/noise voxels.
+2026-06-14 23:03:13,175  BDMAP_00000031: vertebrae_T12, removed 14147 leakage/noise voxels.
+2026-06-14 23:04:06,355  BDMAP_00000031: vertebrae_L1, removed 5478 leakage/noise voxels.
+2026-06-14 23:05:00,027  BDMAP_00000031: vertebrae_L2, removed 452 leakage/noise voxels.
+2026-06-14 23:05:54,532  BDMAP_00000031: vertebrae_L3, removed 34 leakage/noise voxels.
+2026-06-14 23:06:49,347  BDMAP_00000031: vertebrae_L4, removed 6 leakage/noise voxels.
+2026-06-14 23:08:10,744  BDMAP_00000031: done, 24 vertebrae retained.
